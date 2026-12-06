@@ -20,3 +20,4 @@ Technologies Used
 Project
 
 Created as part of my web development internship.
+Project status: Week 1 completed – Weather dashboard created.
