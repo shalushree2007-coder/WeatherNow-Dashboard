@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Weather Dashboard</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <h1>WeatherNow 🌤️</h1>
+
+    <!-- Search and Temperature Buttons -->
+    <div class="search-box">
+
+        <input type="text" id="city-input"
+               placeholder="Enter city name">
+
+        <button type="button" id="search-button">
+            Search
+        </button>
+
+        <button type="button" id="unit-toggle">
+            Switch to °F
+        </button>
+
+    </div>
+
+    <!-- Current Weather -->
+    <div class="weather-card" id="current-weather">
+    </div>
+
+    <!-- 7-Day Forecast -->
+    <h2 class="forecast-title">7-Day Forecast</h2>
+
+    <div class="forecast-container" id="forecast-container">
+    </div>
+
+    <script src="script.js"></script>
+
+</body>
+</html>
+
