@@ -1,3 +1,5 @@
+
+ 
 * {
     margin: 0;
     padding: 0;
@@ -57,5 +59,35 @@ button {
 .weather-card h2 {
     color: #1565c0;
     margin-bottom: 15px;
+}
+
+/* 7-Day Forecast */
+
+#forecast-container {
+    display: grid;
+    grid-template-columns: repeat(7, minmax(0, 1fr));
+    gap: 12px;
+    margin-top: 25px;
+}
+
+.forecast-card {
+    font-size: 14px;
+    margin: 8px 0;
+}
+
+/* Mobile screen */
+
+@media (max-width: 600px) {
+    body {
+        padding: 12px;
+    }
+
+    .search-box {
+        flex-wrap: wrap;
+    }
+
+    #forecast-container {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
 }
 
