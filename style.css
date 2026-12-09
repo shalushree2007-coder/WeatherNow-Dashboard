@@ -181,3 +181,47 @@ input:focus-visible {
     }
 }
 
+
+/* Mobile vertical layout */
+@media (max-width: 600px) {
+
+    body {
+        width: 100%;
+        padding: 12px;
+        overflow-x: hidden;
+    }
+
+    .search-box {
+        display: flex;
+        flex-direction: column;
+        width: 100%;
+        gap: 12px;
+    }
+
+    .search-box input,
+    .search-box button {
+        width: 100%;
+        max-width: 100%;
+    }
+
+    .weather-card {
+        width: 100%;
+    }
+
+    #favorites-container {
+        display: flex;
+        flex-direction: column;
+        align-items: flex-start;
+    }
+
+    #forecast-container {
+        display: grid;
+        grid-template-columns: 1fr;
+        width: 100%;
+    }
+
+    .forecast-card {
+        width: 100%;
+    }
+}
+
