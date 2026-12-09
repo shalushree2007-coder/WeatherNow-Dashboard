@@ -29,7 +29,8 @@ WeatherNow is a responsive weather dashboard built using HTML, CSS, and JavaScri
 
 🌐 Live Demo
 
-"View WeatherNow Website" (PASTE_YOUR_GITHUB_PAGES_LINK_HERE)
+"View WeatherNow Website" 
+shalushree2007-coder.github.io/WeatherNow-Dashboard/
 
 📂 Project Structure
 
