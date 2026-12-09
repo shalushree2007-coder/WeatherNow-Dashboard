@@ -1,31 +1,67 @@
-WeatherNow 🌤️
+🌤️ WeatherNow – Weather Dashboard
 
-A responsive weather dashboard built using HTML, CSS and JavaScript.
+WeatherNow is a responsive weather dashboard built using HTML, CSS, and JavaScript. It provides real-time weather information and a 7-day forecast for different cities.
 
-Features
+✨ Features
 
-- Search weather by city name
-- Live weather data using Open-Meteo API
-- Current temperature, humidity and wind speed
-- 7-day weather forecast
-- Celsius and Fahrenheit conversion
-- Loading message and error handling
-- Responsive mobile layout
+- Search for cities around the world.
+- Display current weather information.
+- View a 7-day weather forecast.
+- Switch between Celsius and Fahrenheit.
+- Save favourite cities.
+- Load saved cities with one click.
+- Remove saved cities.
+- Prevent duplicate favourite cities.
+- Store favourite cities using Local Storage.
+- Remember the last searched city.
+- Remember the selected temperature unit.
+- Responsive layout for mobile and desktop.
+- Keyboard accessibility and focus styles.
 
-Technologies Used
+🛠️ Technologies Used
 
-- HTML
-- CSS
+- HTML5
+- CSS3
 - JavaScript
 - Open-Meteo API
+- Local Storage
+- GitHub Pages
 
-How to Use
+🌐 Live Demo
 
-1. Open the WeatherNow dashboard.
+"View WeatherNow Website" (PASTE_YOUR_GITHUB_PAGES_LINK_HERE)
+
+📂 Project Structure
+
+WeatherNow/
+│
+├── index.html
+├── style.css
+├── script.js
+└── README.md
+
+🚀 How to Use
+
+1. Open the WeatherNow website.
 2. Enter a city name.
-3. Click Search to view live weather.
-4. Switch between °C and °F.
+3. Click Search to view the weather.
+4. View the current weather and 7-day forecast.
+5. Switch between Celsius and Fahrenheit.
+6. Click Save City to save a favourite city.
+7. Click a saved city to view its weather.
+8. Remove saved cities when needed.
 
-Developer
+🌍 API Used
 
-Built as part of my web development internship.
+Open-Meteo API
+
+- Geocoding API: https://geocoding-api.open-meteo.com/
+- Weather API: https://open-meteo.com/
+
+👩‍💻 Developer
+
+Developed as part of my SkillMe Internship.
+
+Project: WeatherNow – Weather Dashboard
+
+Task: Week 4
