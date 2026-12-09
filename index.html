@@ -1,21 +1,33 @@
 
 
 <!DOCTYPE html>
-<html>
+<html lang="en">
+
 <head>
-    <title>Weather Dashboard</title>
+    <meta charset="UTF-8">
+
+    <!-- Mobile responsive setting -->
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>WeatherNow - Weather Dashboard</title>
+
     <link rel="stylesheet" href="style.css">
 </head>
 
 <body>
 
+    <!-- Website Heading -->
     <h1>WeatherNow 🌤️</h1>
 
     <!-- Search and Temperature Buttons -->
     <div class="search-box">
 
-        <input type="text" id="city-input"
-               placeholder="Enter city name">
+        <input
+            type="text"
+            id="city-input"
+            placeholder="Enter city name"
+            aria-label="Enter city name"
+        >
 
         <button type="button" id="search-button">
             Search
@@ -28,17 +40,28 @@
     </div>
 
     <!-- Current Weather -->
-    <div class="weather-card" id="current-weather">
-    </div>
-<h2>Favourite Cities ⭐</h2>
-<div id="favorites-container"></div>
-    <!-- 7-Day Forecast -->
+    <div
+        class="weather-card"
+        id="current-weather"
+        aria-live="polite"
+    ></div>
+
+    <!-- Favourite Cities -->
+    <h2>Favourite Cities ⭐</h2>
+
+    <div id="favorites-container"></div>
+
+    <!-- Seven-Day Forecast -->
     <h2 class="forecast-title">7-Day Forecast</h2>
 
-    <div class="forecast-container" id="forecast-container">
-    </div>
+    <div
+        class="forecast-container"
+        id="forecast-container"
+    ></div>
 
+    <!-- JavaScript -->
     <script src="script.js"></script>
 
 </body>
+
 </html>
