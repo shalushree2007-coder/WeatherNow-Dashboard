@@ -1,81 +1,148 @@
 
- 
+
 * {
     margin: 0;
     padding: 0;
     box-sizing: border-box;
 }
 
+html, body {
+    width: 100%;
+    min-height: 100%;
+    overflow-x: hidden;
+}
+
 body {
     font-family: Arial, sans-serif;
-    background-color: #eaf4ff;
-    color: #222;
+    background: linear-gradient(135deg, #dff3ff, #f5fbff);
+    color: #23415c;
     padding: 20px;
 }
 
 h1 {
     text-align: center;
-    color: #1565c0;
-    margin-top: 30px;
-}
-
-p {
-    text-align: center;
-    margin-top: 15px;
-    font-size: 18px;
+    color: #1675c5;
+    margin: 20px 0;
 }
 
 .search-box {
     display: flex;
     justify-content: center;
+    align-items: center;
     gap: 10px;
-    margin: 30px 0;
+    flex-wrap: wrap;
+    width: 100%;
+    max-width: 650px;
+    margin: 25px auto;
 }
 
 input {
+    flex: 1 1 180px;
+    min-width: 0;
     padding: 12px;
-    border: 1px solid #aaa;
-    border-radius: 8px;
+    border: 1px solid #b6d9f5;
+    border-radius: 10px;
+    font-size: 15px;
 }
 
 button {
-    padding: 12px 20px;
-    background-color: #1565c0;
+    padding: 12px 16px;
+    background: #278bd5;
     color: white;
     border: none;
-    border-radius: 8px;
+    border-radius: 10px;
+    cursor: pointer;
+}
+
+button:focus-visible,
+input:focus-visible {
+    outline: 3px solid #ffbf47;
+    outline-offset: 3px;
 }
 
 .weather-card {
+    width: 100%;
+    max-width: 450px;
+    margin: 20px auto;
+    padding: 25px;
     background: white;
-    padding: 30px;
-    border-radius: 15px;
+    border-radius: 18px;
     text-align: center;
-    max-width: 400px;
-    margin: auto;
-    box-shadow: 0 4px 12px #0002;
+    box-shadow: 0 5px 18px #00000012;
+    overflow-wrap: anywhere;
 }
 
 .weather-card h2 {
-    color: #1565c0;
+    color: #1675c5;
     margin-bottom: 15px;
 }
 
-/* 7-Day Forecast */
+.weather-card h1 {
+    font-size: 38px;
+}
 
-#forecast-container {
+.weather-card p {
+    margin: 12px 0;
+}
+
+.forecast-title {
+    text-align: center;
+    margin: 30px 0 15px;
+}
+
+#forecast-container,
+.forecast-container {
     display: grid;
     grid-template-columns: repeat(7, minmax(0, 1fr));
     gap: 12px;
-    margin-top: 25px;
+    width: 100%;
+    margin-top: 20px;
 }
 
 .forecast-card {
+    min-width: 0;
+    padding: 15px 8px;
+    background: white;
+    border-radius: 14px;
+    text-align: center;
+    box-shadow: 0 4px 12px #00000010;
+    overflow-wrap: anywhere;
+}
+
+.forecast-card h3 {
+    color: #1675c5;
     font-size: 14px;
+    margin-bottom: 10px;
+}
+
+.forecast-card h2 {
+    margin-bottom: 10px;
+}
+
+.forecast-card p {
+    font-size: 13px;
     margin: 8px 0;
 }
 
-/* Mobile screen */
+#favorites-container {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px;
+    width: 100%;
+    margin: 15px 0;
+}
+
+.favorite-chip {
+    display: flex;
+    flex-wrap: nowrap;
+    max-width: 100%;
+    gap: 5px;
+}
+
+.favorite-chip button {
+    min-width: 0;
+    overflow-wrap: anywhere;
+}
 
 @media (max-width: 600px) {
     body {
@@ -83,11 +150,34 @@ button {
     }
 
     .search-box {
-        flex-wrap: wrap;
+        gap: 8px;
     }
 
-    #forecast-container {
+    .search-box input {
+        flex-basis: 100%;
+        width: 100%;
+    }
+
+    .weather-card {
+        padding: 20px 12px;
+    }
+
+    .weather-card h1 {
+        font-size: 30px;
+    }
+
+    #forecast-container,
+    .forecast-container {
         grid-template-columns: repeat(2, minmax(0, 1fr));
+        gap: 10px;
+    }
+
+    .forecast-card {
+        padding: 14px 6px;
+    }
+
+    button {
+        max-width: 100%;
     }
 }
 
